@@ -205,3 +205,5 @@ DJ	video.alexanderstreet.com
 NeverProxy https://dq8wtqudsgu83.cloudfront.net
 NeverProxy d3crmev290s45i.cloudfront.net
 NeverProxy media.proquest.com
+
+# Update: 2025-10-12
